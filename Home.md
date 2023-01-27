@@ -2,7 +2,21 @@ Welcome to the GreenFoot-Game wiki!
 
 # Features
 
+The game has items which can be picked up by the user. These items include: jewels for a scoring system, clock to increase the time, potion for a higher jump, sword to be able to defeat the enemies, cookie to win the game. The game also includes enemy which when touched while not holding a sword will end the game and send the user to a screen where they can restart the game. The game also includes moving platforms and walls which act as aids and obstacles to the user's journey. Another feature is the portal which allows the user to move to different levels. Finally there is a clock that ticks down, when it reaches 0 the user is sent to the Game Over screen 
+
 # Design
+
+Rough idea for levels, level 1 & 2, the ‘win’ and ‘game over’ screen, with the button to play the game again. 
+![image](https://user-images.githubusercontent.com/104673207/215070903-b52676a5-4258-41a1-9c3b-d7abf6e2e478.png)
+
+All of the graphics used in the game are from ‘opengameart.org’ website, which allows users to download different graphics which then can be used for them all copyright free, as long as it is for non-profit purposes.
+Other graphics were created by the group members or used from the Greenfoot provided graphics. All of the sound effects in the game is also copyright free.
+Some of the initial designs might be changed in the end result.
+
+Prior to coding, all of the classes which were needed for this project had to be identified. The classes used in coding of this game can be found in the following slide - slide 7 . All of the classes and attributes and behaviours were planned out before creating the game. We knew we would need a class for a main character. This class would need to have variables which could be changed from outside the class. For example the  jumpStrength variable which determines how high the character can jump. This was changed when the Potion is picked up.
+
+![image](https://user-images.githubusercontent.com/104673207/215071126-72cfe7c8-3307-41c7-aa81-962d7448efe4.png)
+
 
 # Screenshots
 
